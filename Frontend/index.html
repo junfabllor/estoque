@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Estoque</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Estoque</h1>
+        
+        <div class="form-section">
+            <h2>Cadastrar Produto</h2>
+            <form id="produtoForm">
+                <input type="hidden" id="produtoId">
+                <input type="text" id="nome" placeholder="Nome do Produto" required>
+                <input type="text" id="descricao" placeholder="Descrição">
+                <input type="number" id="quantidade" placeholder="Quantidade" required>
+                <input type="number" id="preco" placeholder="Preço" step="0.01" required>
+                <div class="button-group">
+                    <button type="submit">Salvar</button>
+                    <button type="button" id="cancelar" style="display:none;">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="list-section">
+            <h2>Produtos em Estoque</h2>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Pesquisar produto por nome ou descrição...">
+            </div>
+            <table id="produtosTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>Descrição</th>
+                        <th>Quantidade</th>
+                        <th>Preço</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="produtosBody"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

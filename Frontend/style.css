@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(255, 140, 0, 0.2);
+    border: 1px solid #333;
+}
+
+h1 {
+    color: #ff8c00;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.5em;
+    text-shadow: 0 0 20px rgba(255, 140, 0, 0.3);
+}
+
+h2 {
+    color: #ff8c00;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.form-section {
+    margin-bottom: 40px;
+    background: #0d0d0d;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ff8c00;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 10px rgba(255, 140, 0, 0.3);
+}
+
+input::placeholder {
+    color: #666;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #ff8c00 0%, #ff6600 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff6600 0%, #ff4500 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 140, 0, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#cancelar {
+    background: linear-gradient(135deg, #666 0%, #444 100%);
+}
+
+#cancelar:hover {
+    background: linear-gradient(135deg, #888 0%, #666 100%);
+}
+
+.list-section {
+    margin-bottom: 40px;
+}
+
+.search-box {
+    margin-bottom: 15px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 14px;
+    background: #0d0d0d;
+    border: 2px solid #333;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+}
+
+#searchInput::placeholder {
+    color: #666;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #0d0d0d;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background: linear-gradient(135deg, #ff8c00 0%, #ff6600 100%);
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+tr {
+    transition: all 0.3s ease;
+}
+
+tr:hover {
+    background: #1a1a1a;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+.action-btn {
+    padding: 8px 15px;
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+.edit-btn {
+    background: linear-gradient(135deg, #ff8c00 0%, #ff6600 100%);
+}
+
+.edit-btn:hover {
+    background: linear-gradient(135deg, #ff6600 0%, #ff4500 100%);
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+}
+
+.delete-btn:hover {
+    background: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+}
